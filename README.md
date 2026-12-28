@@ -39,13 +39,13 @@ Running a club, university, or workshop CTF shouldn't require wrestling with hea
 
 ---
 
-## ✨ Features
+## Features
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### 🎮 Player Portal
+### Player Portal
 - **Event-scoped login** with email & personal access code
 - **Single active session** per player per event (with explicit force-login to switch devices)
 - **Challenge browser** with category filters, search, difficulty badges, and auto-linkified URLs
@@ -57,7 +57,7 @@ Running a club, university, or workshop CTF shouldn't require wrestling with hea
 </td>
 <td width="50%" valign="top">
 
-### 🛡️ Admin Console
+### Admin Console
 - **Operations dashboard** with live event, challenge, ticket & audit metrics
 - **Event lifecycle controls** (`draft` → `active` → `paused` → `closed`), freeze & visibility toggles
 - **Challenge & category CRUD** with solve counts and per-challenge solver lists
@@ -72,7 +72,7 @@ Running a club, university, or workshop CTF shouldn't require wrestling with hea
 
 ---
 
-## 📸 Screenshots & Demo
+## Screenshots & Demo
 
 > [!NOTE]
 > Screenshots are not yet checked into this repository. To showcase your deployment, place captures under `docs/screenshots/` and embed them here.
@@ -87,7 +87,7 @@ Running a club, university, or workshop CTF shouldn't require wrestling with hea
 
 ---
 
-## 🏗 Architecture
+## Architecture
 
 ```mermaid
 flowchart LR
@@ -148,7 +148,7 @@ sequenceDiagram
 
 ---
 
-## 🧰 Tech Stack
+## Tech Stack
 
 | Layer | Technologies |
 | :--- | :--- |
@@ -160,7 +160,7 @@ sequenceDiagram
 
 ---
 
-## 🚀 Quick Start
+## Quick Start
 
 ### Prerequisites
 
@@ -281,7 +281,7 @@ Once enabled, `/admin/login` automatically prompts for the 6-digit authenticator
 
 ---
 
-## ⚙️ Environment Variables
+## Environment Variables
 
 Environment configs are strictly separated between `backend/.env` and `frontend/.env` (see root [.env.example](./.env.example)).
 
@@ -326,7 +326,7 @@ Environment configs are strictly separated between `backend/.env` and `frontend/
 
 ---
 
-## 🎯 Creating and Managing CTF Challenges
+## Creating and Managing CTF Challenges
 
 1. Sign in at `/admin/login`.
 2. **Create an event** in `/admin/events` (`draft` status, `end_time > start_time`).
@@ -346,7 +346,7 @@ Environment configs are strictly separated between `backend/.env` and `frontend/
 
 ---
 
-## 🧪 Commands, Utility Scripts & Testing
+## Commands, Utility Scripts & Testing
 
 | Directory | Command | Description |
 | :--- | :--- | :--- |
@@ -380,7 +380,7 @@ Run from `backend/` (requires a configured `backend/.env`):
 
 ---
 
-## 📁 Project Structure
+## Project Structure
 
 ```text
 CTF-PLATFORM/
@@ -418,7 +418,7 @@ CTF-PLATFORM/
 
 ---
 
-## 🔌 API Reference
+## API Reference
 
 <details>
 <summary><b>Health & Player Endpoints</b></summary>
@@ -523,7 +523,7 @@ GET    /api/admin/audit                  Paginated admin audit log
 
 ---
 
-## ☁️ Deployment
+## Deployment
 
 ### Frontend — Vercel
 Root `vercel.json` is preconfigured for monorepo deployment (and `frontend/vercel.json` mirrors the same security/CSP headers and SPA rewrites if deploying from `frontend/`).
@@ -540,7 +540,7 @@ Root `vercel.json` is preconfigured for monorepo deployment (and `frontend/verce
 
 ---
 
-## 🔒 Security
+## Security
 
 | Control | Implementation |
 | :--- | :--- |
@@ -555,7 +555,7 @@ Found a vulnerability? **Do not open a public issue.** Report it privately via G
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 <details>
 <summary><b>Common setup & runtime issues</b></summary>
@@ -574,13 +574,13 @@ Found a vulnerability? **Do not open a public issue.** Report it privately via G
 
 ---
 
-## 🤝 Contributing
+## Contributing
 
 Contributions are welcome! Check out our [Contributing Guide](./CONTRIBUTING.md), [Code of Conduct](./CODE_OF_CONDUCT.md), and [open issues](https://github.com/owasppccoe/CTF-PLATFORM/issues) to get started.
 
 ---
 
-## 📄 License & Third-Party Notices
+## License & Third-Party Notices
 
 - **License:** Licensed under the [Apache License, Version 2.0](./LICENSE) — Copyright 2026 OWASP PCCOE.
 - **Third-party packages:** Most dependencies use `MIT`, `ISC`, `BSD-2-Clause`, or `Apache-2.0`. Note that `gsap` uses the [GreenSock Standard "no charge" license](https://gsap.com/standard-license) (free for most web apps, with restrictions on competing animation tools).
@@ -590,6 +590,6 @@ Contributions are welcome! Check out our [Contributing Guide](./CONTRIBUTING.md)
 
 <div align="center">
 
-Built with ❤️ by **OWASP PCCOE** · [Report a Bug](https://github.com/owasppccoe/CTF-PLATFORM/issues/new?template=bug_report.yml) · [Request a Feature](https://github.com/owasppccoe/CTF-PLATFORM/issues/new?template=feature_request.yml) · [Security Policy](./SECURITY.md)
+Built by **OWASP PCCOE** · [Report a Bug](https://github.com/owasppccoe/CTF-PLATFORM/issues/new?template=bug_report.yml) · [Request a Feature](https://github.com/owasppccoe/CTF-PLATFORM/issues/new?template=feature_request.yml) · [Security Policy](./SECURITY.md)
 
 </div>
