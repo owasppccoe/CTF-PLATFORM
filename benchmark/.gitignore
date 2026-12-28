@@ -1,0 +1,12 @@
+# Generated per-run output — not committed
+benchmark_results.json
+benchmark_report.html
+benchmark_live.log
+
+# Seeded credentials — sensitive, regenerate with seed:benchmark
+users.json
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo

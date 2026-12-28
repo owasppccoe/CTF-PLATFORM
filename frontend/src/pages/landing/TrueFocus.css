@@ -1,0 +1,59 @@
+.true-focus-container {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.35em;
+  white-space: nowrap;
+}
+
+.true-focus-word {
+  position: relative;
+  font-family: inherit;
+  font-weight: inherit;
+  color: #ffffff;
+  will-change: filter, opacity, transform;
+  text-shadow: 0 4px 25px rgba(0, 0, 0, 0.95), 0 0 25px rgba(255, 255, 255, 0.2);
+}
+
+.true-focus-frame {
+  position: absolute;
+  pointer-events: none;
+  box-sizing: border-box;
+}
+
+.true-focus-corner {
+  position: absolute;
+  width: clamp(18px, 2.5vw, 32px);
+  height: clamp(18px, 2.5vw, 32px);
+  border-style: solid;
+  pointer-events: none;
+}
+
+.true-focus-corner.top-left {
+  top: 0;
+  left: 0;
+  border-width: clamp(3px, 0.5vw, 5px) 0 0 clamp(3px, 0.5vw, 5px);
+  border-top-left-radius: 4px;
+}
+
+.true-focus-corner.top-right {
+  top: 0;
+  right: 0;
+  border-width: clamp(3px, 0.5vw, 5px) clamp(3px, 0.5vw, 5px) 0 0;
+  border-top-right-radius: 4px;
+}
+
+.true-focus-corner.bottom-left {
+  bottom: 0;
+  left: 0;
+  border-width: 0 0 clamp(3px, 0.5vw, 5px) clamp(3px, 0.5vw, 5px);
+  border-bottom-left-radius: 4px;
+}
+
+.true-focus-corner.bottom-right {
+  bottom: 0;
+  right: 0;
+  border-width: 0 clamp(3px, 0.5vw, 5px) clamp(3px, 0.5vw, 5px) 0;
+  border-bottom-right-radius: 4px;
+}
